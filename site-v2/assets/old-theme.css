@@ -1,0 +1,15 @@
+/* يوحّد صفحات الأرشيف مع شكل الموقع الحالي: خلفية بيضاء، خط أميري، ذهبي #8B6508 */
+:root{--paper:#fff;--card:#fff;--sand:#fafafa;--line:#e5e5e5;--ink:#333;--muted:#666;--gold:#8B6508;--gold2:#b08a2e}
+body{background:#fff;color:#333;font-family:Amiri,"Noto Naskh Arabic",serif}
+h1,h2,h3,h4,.brand,.nav,.btn,.eyebrow,.chip{font-family:Amiri,"Noto Naskh Arabic",serif}
+h1,h2,h3,h4{color:#8B6508}
+.top,.home .top,.home .top.solid{background:#fff !important;border-bottom:3px solid #8B6508 !important;backdrop-filter:none;-webkit-backdrop-filter:none}
+.home .top:not(.solid) .brand,.home .top:not(.solid) .nav>a,.home .top:not(.solid) .ddb,.home .top:not(.solid) .ico{color:#333}
+.home .top:not(.solid) .brand img{filter:none}
+.phero{background:#fff !important;color:#333 !important;border-bottom:1px solid #e5e5e5}
+.phero::before{display:none}
+.phero h1{color:#8B6508 !important;text-align:center}
+.phero .crumbs,.phero .crumbs a,.phero .lede{color:#666 !important}
+.phero .meta span,.phero .chip{color:#555;border-color:#ddd}
+.prose h2,.prose h3,.prose h4{color:#8B6508}
+.brand,.brand span,.brand em,.home .top:not(.solid) .brand{color:#8B6508 !important}
