@@ -1,2 +1,22 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>https://www.almuhaya.com/</loc></url><url><loc>https://www.almuhaya.com/documents</loc></url><url><loc>https://www.almuhaya.com/library</loc></url><url><loc>https://www.almuhaya.com/post/almuhaya</loc></url><url><loc>https://www.almuhaya.com/post/nasser-braz-muhaya</loc></url><url><loc>https://www.almuhaya.com/post/saddah-bin-muhaya</loc></url><url><loc>https://www.almuhaya.com/post/turki1-bin-saddah</loc></url><url><loc>https://www.almuhaya.com/post/matrouk-bin-saddah</loc></url><url><loc>https://www.almuhaya.com/post/affas-bin-muhaya</loc></url><url><loc>https://www.almuhaya.com/post/faihan-bin-muhaya</loc></url><url><loc>https://www.almuhaya.com/post/nasser-bin-jerman-bin-muhaya</loc></url><url><loc>https://www.almuhaya.com/post/turki2-bin-muhaya</loc></url><url><loc>https://www.almuhaya.com/post/mutaib-bin-turki-bin-muhaya</loc></url><url><loc>https://www.almuhaya.com/post/unification</loc></url><url><loc>https://www.almuhaya.com/post/al-muhaya-horses</loc></url><url><loc>https://www.almuhaya.com/post/timeline</loc></url><url><loc>https://www.almuhaya.com/post/sajer</loc></url><url><loc>https://www.almuhaya.com/post/references</loc></url></urlset>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+<url><loc>https://www.almuhaya.com/</loc><lastmod>2026-12-22</lastmod></url>
+<url><loc>https://www.almuhaya.com/archive</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://www.almuhaya.com/img/cover.jpg</image:loc></image:image></url>
+<url><loc>https://www.almuhaya.com/documents</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://www.almuhaya.com/img/talha-wasm.jpg</image:loc></image:image></url>
+<url><loc>https://www.almuhaya.com/library</loc><lastmod>2026-12-22</lastmod></url>
+<url><loc>https://www.almuhaya.com/post/almuhaya</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://www.almuhaya.com/img/talha-wasm.jpg</image:loc></image:image></url>
+<url><loc>https://www.almuhaya.com/post/nasser-braz-muhaya</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://www.almuhaya.com/img/74c40828-b043.jpg</image:loc></image:image></url>
+<url><loc>https://www.almuhaya.com/post/saddah-bin-muhaya</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://www.almuhaya.com/img/cb44d16b-e7de.jpg</image:loc></image:image></url>
+<url><loc>https://www.almuhaya.com/post/turki1-bin-saddah</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://www.almuhaya.com/img/5ae9a33b-ca8e.jpg</image:loc></image:image></url>
+<url><loc>https://www.almuhaya.com/post/matrouk-bin-saddah</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://www.almuhaya.com/img/239dd4d3-b898.jpg</image:loc></image:image></url>
+<url><loc>https://www.almuhaya.com/post/affas-bin-muhaya</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://www.almuhaya.com/img/ec211cc7-03be.jpg</image:loc></image:image></url>
+<url><loc>https://www.almuhaya.com/post/faihan-bin-muhaya</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://www.almuhaya.com/img/e17dadf1-ea8b.jpg</image:loc></image:image></url>
+<url><loc>https://www.almuhaya.com/post/nasser-bin-jerman-bin-muhaya</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://www.almuhaya.com/img/190adb0f-cc4e.jpg</image:loc></image:image></url>
+<url><loc>https://www.almuhaya.com/post/turki2-bin-muhaya</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://www.almuhaya.com/img/92698793-c885.jpg</image:loc></image:image></url>
+<url><loc>https://www.almuhaya.com/post/mutaib-bin-turki-bin-muhaya</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://www.almuhaya.com/img/18a2c3cc-40ec.jpg</image:loc></image:image></url>
+<url><loc>https://www.almuhaya.com/post/unification</loc><lastmod>2026-12-22</lastmod></url>
+<url><loc>https://www.almuhaya.com/post/al-muhaya-horses</loc><lastmod>2026-12-22</lastmod></url>
+<url><loc>https://www.almuhaya.com/post/timeline</loc><lastmod>2026-12-22</lastmod></url>
+<url><loc>https://www.almuhaya.com/post/sajer</loc><lastmod>2026-12-22</lastmod></url>
+<url><loc>https://www.almuhaya.com/post/references</loc><lastmod>2026-12-22</lastmod></url>
+</urlset>
