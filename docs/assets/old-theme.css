@@ -17,3 +17,5 @@ h1,h2,h3,h4{color:#8B6508}
 .langsw{font:600 14px/1 system-ui,sans-serif !important;letter-spacing:.5px;padding:6px 10px;border:1px solid currentColor;border-radius:999px;color:#8B6508 !important;text-decoration:none !important;margin-inline:4px;white-space:nowrap}@media (max-width:520px){.langsw{font-size:11px !important;padding:4px 6px}}
 html[dir=ltr] .prose th,html[dir=ltr] .evf figcaption,html[dir=ltr] .gi figcaption{text-align:left}html[dir=ltr] .phero h1{text-align:left}
 @media (min-width:1021px) and (max-width:1280px){.nav>a,.ddb{padding:4px 5px !important;font-size:.88em !important}.brand em{display:none}}
+
+details.cite{margin-top:1.8em;padding:0;border:0;background:none;font-size:.92em}details.cite>summary{cursor:pointer;color:#8b6b1f;list-style:none;display:inline-block;padding:2px 0;border-bottom:1px dashed currentColor;opacity:.85}details.cite>summary::-webkit-details-marker{display:none}details.cite[open]{padding:12px 14px;border:1px solid rgba(0,0,0,.12);border-radius:10px;background:rgba(0,0,0,.025)}details.cite[open]>summary{margin-bottom:.5em;border:0}
