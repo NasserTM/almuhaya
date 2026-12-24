@@ -152,3 +152,7 @@ if(grid){
 /* lineage: grid lines height */
 const lanes=$('.lanes');if(lanes){const set=()=>lanes.style.setProperty('--h',(lanes.offsetHeight-40)+'px');set();addEventListener('resize',set)}
 }
+
+(function(){var d=new Date();var t;try{t=d.toLocaleDateString('ar-SA-u-ca-islamic-umalqura-nu-latn',{day:'numeric',month:'long',year:'numeric'})+' ('+d.toLocaleDateString('ar-SA-u-ca-gregory-nu-latn',{day:'numeric',month:'long',year:'numeric'})+')';}catch(e){t=d.toISOString().slice(0,10);}
+document.querySelectorAll('.cdate').forEach(function(e){e.textContent=t;});
+document.querySelectorAll('.citecp').forEach(function(b){b.addEventListener('click',function(){var p=b.parentNode.querySelector('.citetx');var x=p?p.textContent:'';(navigator.clipboard?navigator.clipboard.writeText(x):Promise.reject()).then(function(){b.textContent='تم النسخ';setTimeout(function(){b.textContent='نسخ الإحالة';},1800);},function(){var r=document.createRange();r.selectNodeContents(p);var s=getSelection();s.removeAllRanges();s.addRange(r);});});});})();
