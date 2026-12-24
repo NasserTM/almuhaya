@@ -14,3 +14,4 @@ h1,h2,h3,h4{color:#8B6508}
 .prose h2,.prose h3,.prose h4{color:#8B6508}
 .brand,.brand span,.brand em,.home .top:not(.solid) .brand{color:#8B6508 !important}
 .phero .crumbs{display:block !important;margin:0 0 26px !important;position:static !important}.phero h1{line-height:1.4 !important;margin-top:0 !important}
+.langsw{font:600 14px/1 system-ui,sans-serif !important;letter-spacing:.5px;padding:6px 10px;border:1px solid currentColor;border-radius:999px;color:#8B6508 !important;text-decoration:none !important;margin-inline:4px;white-space:nowrap}@media (max-width:520px){.langsw{font-size:11px !important;padding:4px 6px}}
