@@ -30,12 +30,12 @@ document.addEventListener('click',e=>{$$('.dd.open').forEach(d=>{if(!d.contains(
 
 /* search */
 const sw=$('#search'), sq=$('#sq'), sres=$('#sres');
-let idx=null, act=-1;
+let idx=null, act=-1; const EN=document.documentElement.lang==='en';
 const norm=s=>s.replace(/[ً-ْـ]/g,'').replace(/[أإآ]/g,'ا').replace(/ة/g,'ه').replace(/ى/g,'ي').toLowerCase();
 const esc=s=>s.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 async function openSearch(){
   sw.hidden=false;document.body.style.overflow='hidden';sq.focus();
-  if(!idx){try{const r=await fetch(ROOT+'assets/search.json');idx=await r.json();idx.forEach(d=>{d.n=norm(d.p+' '+d.s+' '+d.x)})}catch(e){idx=[]} }
+  if(!idx){try{const r=await fetch(ROOT+(EN?'assets/search-en.json':'assets/search.json'));idx=await r.json();idx.forEach(d=>{d.n=norm(d.p+' '+d.s+' '+d.x)})}catch(e){idx=[]} }
   run();
 }
 function closeSearch(){sw.hidden=true;document.body.style.overflow='';}
@@ -53,10 +53,10 @@ function snippet(x,terms){
 }
 function run(){
   const q=norm(sq.value.trim());act=-1;
-  if(!q){sres.innerHTML='<div class="none">اكتب اسماً أو وقعة أو سنة، مثل: عفاس، الشنانة، 1347</div>';return}
+  if(!q){sres.innerHTML=EN?'<div class="none">Type a name, battle or year, e.g. Affas, Shinanah, 1347</div>':'<div class="none">اكتب اسماً أو وقعة أو سنة، مثل: عفاس، الشنانة، 1347</div>';return}
   const terms=q.split(/\s+/).filter(Boolean);
   const hits=(idx||[]).map(d=>{let sc=0;for(const t of terms){if(!d.n.includes(t))return null;if(norm(d.s).includes(t))sc+=5;if(norm(d.p).includes(t))sc+=3;sc+=1}return[sc,d]}).filter(Boolean).sort((a,b)=>b[0]-a[0]).slice(0,30);
-  sres.innerHTML=hits.length?hits.map(([,d])=>`<a href="${ROOT}${d.u}"><small>${esc(d.p)}</small><b>${esc(d.s)}</b><p>${snippet(d.x,terms)}</p></a>`).join(''):'<div class="none">لا توجد نتائج. جرّب كلمة أخرى.</div>';
+  sres.innerHTML=hits.length?hits.map(([,d])=>`<a href="${ROOT}${d.u}"><small>${esc(d.p)}</small><b>${esc(d.s)}</b><p>${snippet(d.x,terms)}</p></a>`).join(''):(EN?'<div class="none">No results. Try another word.</div>':'<div class="none">لا توجد نتائج. جرّب كلمة أخرى.</div>');
 }
 if(sw){
   sq.addEventListener('input',run);
@@ -140,7 +140,7 @@ if(grid){
   const norm=s=>s.replace(/[ً-ْـ]/g,'').replace(/[أإآ]/g,'ا').replace(/ة/g,'ه').replace(/ى/g,'ي');
   function run(){const k=norm(q.value.trim());let n=0;
     cards.forEach(c=>{const ok=(T==='all'||c.dataset.t.split(' ').includes(T))&&(C==='all'||c.dataset.c===C)&&(!k||norm(c.dataset.q).includes(k));c.hidden=!ok;if(ok)n++});
-    cnt.textContent=n+' مصدراً';empty.hidden=n>0}
+    cnt.textContent=EN?(n+' sources'):(n+' مصدراً');empty.hidden=n>0}
   $$('.lchip').forEach(b=>b.addEventListener('click',()=>{T=b.dataset.t;$$('.lchip').forEach(x=>x.classList.toggle('on',x===b));run();history.replaceState(null,'',T==='all'?location.pathname:'#t='+T)}));
   $$('.cchip').forEach(b=>b.addEventListener('click',()=>{C=b.dataset.c;$$('.cchip').forEach(x=>x.classList.toggle('on',x===b));run()}));
   q.addEventListener('input',run);

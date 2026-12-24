@@ -341,3 +341,4 @@ input[type=search]::-webkit-search-cancel-button{display:none}
 .langsw{font:600 14px/1 system-ui,sans-serif;letter-spacing:.5px;padding:6px 10px;border:1px solid currentColor;border-radius:999px;color:inherit;text-decoration:none;opacity:.8;margin-inline:4px;flex:none;white-space:nowrap}
 @media (max-width:520px){.langsw{font-size:11px;padding:4px 6px;margin-inline:0}.brand em{display:none}}
 .flinks{display:block;columns:1}.flinks a{display:block;break-inside:avoid}
+@media (min-width:1021px) and (max-width:1280px){.nav>a,.ddb{padding:4px 5px !important;font-size:.88em !important}.brand em{display:none}}
