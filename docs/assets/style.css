@@ -337,3 +337,6 @@ input[type=search]::-webkit-search-cancel-button{display:none}
 @media (min-width:1021px){.nav>a,.ddb{white-space:nowrap;padding:4px 9px}}
 
 .cite{margin-top:2.2em;padding:14px 16px;border:1px solid rgba(0,0,0,.12);border-radius:10px;background:rgba(0,0,0,.025)}.cite h2{font-size:1.15em;margin:0 0 .4em}.citetx{font-size:.95em;line-height:1.8;margin:0 0 .6em;word-break:break-word}.citecp{font:inherit;font-size:.85em;padding:4px 14px;border:1px solid currentColor;border-radius:999px;background:none;cursor:pointer;opacity:.8}
+
+.langsw{font:600 14px/1 system-ui,sans-serif;letter-spacing:.5px;padding:6px 10px;border:1px solid currentColor;border-radius:999px;color:inherit;text-decoration:none;opacity:.8;margin-inline:4px;flex:none;white-space:nowrap}
+@media (max-width:520px){.langsw{font-size:11px;padding:4px 6px;margin-inline:0}.brand em{display:none}}
