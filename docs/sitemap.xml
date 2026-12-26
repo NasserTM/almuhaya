@@ -1,6 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 <url><loc>https://www.almuhaya.com/</loc><lastmod>2026-12-22</lastmod></url>
+<url><loc>https://www.almuhaya.com/book.html</loc><lastmod>2026-12-26</lastmod><image:image><image:loc>https://www.almuhaya.com/img/cover.jpg</image:loc></image:image></url>
+<url><loc>https://www.almuhaya.com/en/book.html</loc><lastmod>2026-12-26</lastmod><image:image><image:loc>https://www.almuhaya.com/img/cover-en.jpg</image:loc></image:image></url>
+<url><loc>https://www.almuhaya.com/al-muhaya-book.pdf</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://www.almuhaya.com/al-muhaya-book-en.pdf</loc><lastmod>2026-12-26</lastmod></url>
 <url><loc>https://www.almuhaya.com/archive</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://www.almuhaya.com/img/cover.jpg</image:loc></image:image></url>
 <url><loc>https://www.almuhaya.com/documents</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://www.almuhaya.com/img/talha-wasm.jpg</image:loc></image:image></url>
 <url><loc>https://www.almuhaya.com/library</loc><lastmod>2026-12-22</lastmod></url>
