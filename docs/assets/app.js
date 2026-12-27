@@ -129,7 +129,7 @@ if(lb){
 /* documents filter */
 $$('.chip').forEach(c=>c.addEventListener('click',()=>{
   $$('.chip').forEach(x=>x.classList.toggle('on',x===c));
-  const f=c.dataset.f;$$('.gi').forEach(g=>g.classList.toggle('hide',f!=='all'&&g.dataset.who!==f));
+  const f=c.dataset.f;$$('.gi').forEach(g=>g.classList.toggle('hide',f!=='all'&&!g.dataset.who.split('|').includes(f)));
 }));
 
 
